@@ -2,7 +2,9 @@
 
 This repository accompanies the dissertation **SpikePose: Lightweight Video Human Pose Estimation**. It preserves the experiment framework, model configurations, evaluation tools, and supporting documentation used to study lightweight spiking human-pose estimation on images and videos.
 
-The maintained implementation lives in [`scripts/`](scripts/). For the complete command reference and experiment protocols, see the [experiment framework guide](scripts/README.md).
+This is a frozen record of the MSc experiments. For the paper's evaluation protocol and reported results, see the [SpikePose preprint](https://arxiv.org/abs/2611.06594v1). The dissertation and paper use separate experiment records.
+
+The archived implementation lives in [`scripts/`](scripts/). For the complete command reference and experiment protocols, see the [experiment framework guide](scripts/README.md).
 
 ## Project Overview
 
